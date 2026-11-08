@@ -6,16 +6,16 @@ Projects use R for statistical analysis, data visualisation and reproducible sci
 
 ## Research Projects
 
-### PHQ-9 Psychometrics
+### [PHQ-9 Psychometrics](https://github.com/shane-hodson/phq9-nhanes-psychometrics)
 
 **Dataset:** NHANES 2017 to March 2020  
-**Status:** Analysis complete. Final quality assurance in progress.
+**Status:** Completed, November 2026.
 
 An independent study examining the reliability and dimensionality of the Patient Health Questionnaire-9 (PHQ-9), alongside its association with self-reported functional difficulty.
 
 Methods include complex survey analysis, ordinal reliability estimation, exploratory and confirmatory factor analysis, ordinal regression and spline modelling.
 
-The repository and research report will be made available following final review.
+The repository contains reproducible R scripts, statistical results, figures and a Quarto research report.
 
 ## Research Approach
 
